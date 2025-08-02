@@ -1,0 +1,27 @@
+[
+  {
+    "keyword": "fund",
+    "location": "delhi",
+    "response": "In Delhi, MSMEs can access funding through SIDBI, Delhi Startup Policy, and Mudra Yojana. You can also explore angel investors in NCR."
+  },
+  {
+    "keyword": "tax",
+    "location": "delhi",
+    "response": "Delhi MSMEs must pay GST if turnover exceeds 40 lakhs. No professional tax in Delhi. Income tax applies as per slab."
+  },
+  {
+    "keyword": "scheme",
+    "location": "delhi",
+    "response": "Schemes in Delhi include PMEGP, Credit Guarantee Fund, Stand-up India, and Delhi Startup Policy."
+  },
+  {
+    "keyword": "fund",
+    "location": "maharashtra",
+    "response": "Maharashtra offers funding through MAHA Idea Seed Fund, Startup India, and state innovation grants."
+  },
+  {
+    "keyword": "tax",
+    "location": "maharashtra",
+    "response": "In Maharashtra, MSMEs pay GST and professional tax (up to ₹2500/year). Register your business to avail tax benefits."
+  }
+]
